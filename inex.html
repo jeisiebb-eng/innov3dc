@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INNOV3D | Impresión 3D para Salud y Educación en Chile</title>
+    <meta name="description" content="INNOV3D desarrolla soluciones de impresión 3D para Salud y Educación. Prótesis personalizadas y talleres de impresión 3D desde la Región de Coquimbo para todo Chile.">
+    <meta name="keywords" content="impresión 3D Chile, impresión 3D Coquimbo, prótesis personalizadas Chile, prótesis impresión 3D, talleres impresión 3D, talleres impresión 3D Chile, educación impresión 3D, fabricación 3D Chile">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#1E40AF',
+                            darkblue: '#1E3A8A',
+                            purple: '#6D28D9',
+                            lightpurple: '#8B5CF6',
+                            accent: '#3B82F6',
+                            light: '#F3F4F6',
+                            dark: '#0F172A',
+                            whatsapp: '#25D366',
+                            whatsappDark: '#128C7E'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts & Lucide Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #2563EB 0%, #7C3AED 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1E3A8A 0%, #5B21B6 100%);
+        }
+        .gradient-bg-light {
+            background: linear-gradient(135deg, #EFF6FF 0%, #F5F3FF 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -10px rgba(30, 58, 138, 0.15);
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-brand-purple selection:text-white">
+
+    <!-- MENÚ DE NAVEGACIÓN SUPERIOR FIJO -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100 transition-all duration-200" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo Brand -->
+                <a href="#inicio" class="flex items-center space-x-3 group">
+                    <div class="relative w-11 h-11 flex items-center justify-center">
+                        <svg viewBox="0 0 160 160" class="w-11 h-11 group-hover:scale-105 transition-transform duration-300 drop-shadow-md" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="logoPurp1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#C084FC"/>
+                                    <stop offset="100%" stop-color="#8B5CF6"/>
+                                </linearGradient>
+                                <linearGradient id="logoPurp2" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#7C3AED"/>
+                                    <stop offset="100%" stop-color="#5B21B6"/>
+                                </linearGradient>
+                                <linearGradient id="logoBlue1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#38BDF8"/>
+                                    <stop offset="100%" stop-color="#2563EB"/>
+                                </linearGradient>
+                                <linearGradient id="logoBlue2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#1D4ED8"/>
+                                    <stop offset="100%" stop-color="#1E3A8A"/>
+                                </linearGradient>
+                            </defs>
+                            
+                            <!-- Left Pillar 'i' Dot Cube -->
+                            <path d="M 22 46 L 36 38 L 50 46 L 36 54 Z" fill="url(#logoPurp1)"/>
+                            <path d="M 22 46 L 36 54 L 36 68 L 22 60 Z" fill="url(#logoPurp2)"/>
+                            <path d="M 36 54 L 50 46 L 50 60 L 36 68 Z" fill="#A855F7"/>
+                            
+                            <!-- Left Pillar 'i' Stem -->
+                            <path d="M 22 76 L 36 68 L 50 76 L 36 84 Z" fill="url(#logoPurp1)"/>
+                            <path d="M 22 76 L 36 84 L 36 122 L 22 114 Z" fill="url(#logoPurp2)"/>
+                            <path d="M 36 84 L 50 76 L 50 114 L 36 122 Z" fill="#A855F7"/>
+
+                            <!-- Center '3' & Outer 'D' Isometric Block -->
+                            <path d="M 58 46 L 94 25 L 112 35 L 76 56 Z" fill="url(#logoPurp1)"/>
+                            <path d="M 58 46 L 76 56 L 76 96 L 58 86 Z" fill="url(#logoPurp2)"/>
+                            <path d="M 76 56 L 112 35 L 112 52 L 76 73 Z" fill="#7C3AED"/>
+                            <path d="M 76 73 L 112 52 L 130 62 L 94 83 Z" fill="url(#logoBlue1)"/>
+                            <path d="M 76 73 L 94 83 L 94 120 L 76 110 Z" fill="url(#logoPurp2)"/>
+                            <path d="M 94 83 L 130 62 L 130 78 L 94 99 Z" fill="#3B82F6"/>
+                            <path d="M 58 86 L 94 65 L 112 75 L 76 96 Z" fill="url(#logoPurp1)"/>
+                            <path d="M 58 86 L 76 96 L 76 132 L 58 122 Z" fill="url(#logoPurp2)"/>
+                            <path d="M 76 96 L 130 65 L 148 75 L 94 106 Z" fill="url(#logoBlue1)"/>
+
+                            <!-- Outer Frame 'D' loop -->
+                            <path d="M 94 25 L 130 46 L 148 36 L 112 15 Z" fill="#38BDF8"/>
+                            <path d="M 130 46 L 148 36 L 148 108 L 130 118 Z" fill="url(#logoBlue1)"/>
+                            <path d="M 130 118 L 148 108 L 112 129 L 94 139 Z" fill="url(#logoBlue2)"/>
+                            <path d="M 94 139 L 112 129 L 112 92 L 94 102 Z" fill="#1E3A8A"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-2xl tracking-tight text-slate-900 leading-none">innov<span class="gradient-text">3d</span></span>
+                        <span class="text-[10px] font-semibold tracking-wider text-slate-500 uppercase mt-0.5">Educación & Salud</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex space-x-8 text-sm font-semibold text-slate-600">
+                    <a href="#inicio" class="hover:text-brand-blue transition-colors py-1">Inicio</a>
+                    <a href="#salud" class="hover:text-brand-blue transition-colors py-1">Salud</a>
+                    <a href="#educacion" class="hover:text-brand-blue transition-colors py-1">Educación</a>
+                    <a href="#nosotros" class="hover:text-brand-blue transition-colors py-1">Nosotros</a>
+                    <a href="#faq" class="hover:text-brand-blue transition-colors py-1">FAQ</a>
+                    <a href="#contacto" class="hover:text-brand-blue transition-colors py-1">Contacto</a>
+                </nav>
+
+                <!-- CTA Desktop Nav Button -->
+                <div class="hidden md:flex items-center">
+                    <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20sus%20servicios%20de%20impresi%C3%B3n%203D." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center px-5 py-2.5 border border-transparent rounded-full text-sm font-semibold text-white bg-brand-whatsapp hover:bg-brand-whatsappDark shadow-sm hover:shadow transition-all duration-200 gap-2">
+                        <i data-lucide="message-circle" class="w-4 h-4">="currentColor"</i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button type="button" id="mobile-menu-button" class="p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 focus:outline-none" aria-label="Abrir menú">
+                        <i data-lucide="menu" class="w-6 h-6" id="menu-icon"></i>
+                        <i data-lucide="x" class="w-6 h-6 hidden" id="close-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu Dropdown -->
+        <div class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3 shadow-xl" id="mobile-menu">
+            <a href="#inicio" class="mobile-link block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:text-brand-blue hover:bg-slate-50">Inicio</a>
+            <a href="#salud" class="mobile-link block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:text-brand-blue hover:bg-slate-50">Salud (Prótesis)</a>
+            <a href="#educacion" class="mobile-link block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:text-brand-blue hover:bg-slate-50">Educación (Talleres)</a>
+            <a href="#nosotros" class="mobile-link block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:text-brand-blue hover:bg-slate-50">Sobre INNOV3D</a>
+            <a href="#faq" class="mobile-link block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:text-brand-blue hover:bg-slate-50">Preguntas Frecuentes</a>
+            <a href="#contacto" class="mobile-link block px-3 py-2.5 rounded-md text-base font-medium text-slate-700 hover:text-brand-blue hover:bg-slate-50">Contacto</a>
+            <div class="pt-2">
+                <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20sus%20servicios%20de%20impresi%C3%B3n%203D." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full flex items-center justify-center px-5 py-3 rounded-xl text-base font-semibold text-white bg-brand-whatsapp hover:bg-brand-whatsappDark shadow gap-2">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    <span>Escribir por WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN 1: HERO / PORTADA -->
+    <section id="inicio" class="relative pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden bg-gradient-to-b from-slate-50 via-blue-50/30 to-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    
+                    <!-- Location Badge -->
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/80 border border-blue-200 text-brand-darkblue text-xs sm:text-sm font-semibold tracking-wide">
+                        <span class="flex h-2 w-2 rounded-full bg-brand-blue animate-pulse"></span>
+                        🇨🇱 Región de Coquimbo — Cobertura a todo Chile
+                    </div>
+
+                    <!-- Main Heading -->
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+                        Tecnología 3D que transforma ideas en <span class="gradient-text">soluciones reales.</span>
+                    </h1>
+
+                    <!-- Subtitle -->
+                    <p class="text-lg sm:text-xl text-slate-600 font-normal leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Impresión 3D para <strong class="text-slate-800 font-semibold">Salud</strong> y <strong class="text-slate-800 font-semibold">Educación</strong>, nacida en la Región de Coquimbo y con alcance en todo Chile.
+                    </p>
+
+                    <!-- Text Block -->
+                    <p class="text-base text-slate-500 max-w-xl mx-auto lg:mx-0">
+                        Acercamos la tecnología a quienes más la necesitan, creando soluciones personalizadas y experiencias educativas que permiten aprender haciendo.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20cotizar%20un%20servicio%20de%20impresi%C3%B3n%203D." 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-full text-base font-bold text-white bg-brand-whatsapp hover:bg-brand-whatsappDark shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200 gap-3 group">
+                            <i data-lucide="message-circle" class="w-6 h-6 fill-current"></i>
+                            <span>📲 COTIZAR POR WHATSAPP</span>
+                        </a>
+
+                        <a href="#que-hacemos" 
+                           class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-4 rounded-full text-base font-semibold text-slate-700 bg-white hover:bg-slate-100 border border-slate-200 shadow-sm transition-all duration-200 gap-2">
+                            <span>Conoce nuestros servicios</span>
+                            <i data-lucide="arrow-down" class="w-4 h-4 text-slate-400"></i>
+                        </a>
+                    </div>
+
+                    <!-- Trust indicators -->
+                    <div class="pt-6 border-t border-slate-200/80 grid grid-cols-3 gap-4 text-center lg:text-left">
+                        <div>
+                            <span class="block text-2xl font-bold text-slate-900">100%</span>
+                            <span class="text-xs text-slate-500 font-medium">Personalizado</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl font-bold text-slate-900">Coquimbo</span>
+                            <span class="text-xs text-slate-500 font-medium">Origen Regional</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl font-bold text-slate-900">Envíos</span>
+                            <span class="text-xs text-slate-500 font-medium">A todo Chile 🇨🇱</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Hero Right Visual Element -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <!-- Background Glow Effect -->
+                        <div class="absolute -inset-4 rounded-3xl bg-gradient-to-r from-blue-500/20 to-purple-500/20 blur-2xl -z-10"></div>
+                        
+                        <!-- Main Card / Image Container -->
+                        <div class="bg-white rounded-3xl p-3 shadow-2xl border border-slate-100 overflow-hidden">
+                            <!-- Visual composition representation using SVG & Structured UI -->
+                            <div class="relative rounded-2xl overflow-hidden bg-slate-900 aspect-[4/3] flex items-center justify-center group">
+                                <svg class="absolute inset-0 w-full h-full object-cover opacity-60" viewBox="0 0 600 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="600" height="450" fill="#0F172A"/>
+                                    <!-- Grid Pattern -->
+                                    <path d="M0 50H600M0 100H600M0 150H600M0 200H600M0 250H600M0 300H600M0 350H600M0 400H600" stroke="#1E293B" stroke-width="1"/>
+                                    <path d="M50 0V450M100 0V450M150 0V450M200 0V450M250 0V450M300 0V450M350 0V450M400 0V450M450 0V450M500 0V450M550 0V450" stroke="#1E293B" stroke-width="1"/>
+                                    <!-- 3D Printer Bed & Mechanical arm stylized visual -->
+                                    <rect x="150" y="320" width="300" height="15" rx="4" fill="#334155"/>
+                                    <path d="M200 320 L250 200 L350 200 L400 320 Z" fill="url(#grad1)" opacity="0.8"/>
+                                    <!-- Extruder Head -->
+                                    <rect x="280" y="150" width="40" height="50" rx="4" fill="#2563EB"/>
+                                    <circle cx="300" cy="200" r="4" fill="#60A5FA"/>
+                                    <!-- Laser effect beam -->
+                                    <line x1="300" y1="200" x2="300" y2="280" stroke="#818CF8" stroke-width="3" stroke-dasharray="4 2" />
+                                    <!-- Fabricating prosthetic object -->
+                                    <path d="M270 280 Q300 250 330 280 T300 320 Z" fill="url(#grad2)"/>
+                                    <defs>
+                                        <linearGradient id="grad1" x1="200" y1="200" x2="400" y2="320" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3B82F6" stop-opacity="0.4"/>
+                                            <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.1"/>
+                                        </linearGradient>
+                                        <linearGradient id="grad2" x1="270" y1="250" x2="330" y2="320" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#60A5FA"/>
+                                            <stop offset="1" stop-color="#A78BFA"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+
+                                <!-- Text Overlay Badge -->
+                                <div class="absolute bottom-4 left-4 right-4 bg-slate-900/80 backdrop-blur-md p-4 rounded-xl border border-slate-700/50 flex items-center justify-between text-white">
+                                    <div class="flex items-center space-x-3">
+                                        <div class="w-3 h-3 rounded-full bg-emerald-400 animate-ping"></div>
+                                        <div>
+                                            <p class="text-xs font-semibold text-slate-200">Fabricación Digital en Proceso</p>
+                                            <p class="text-[10px] text-slate-400">Modelado biomecánico & educativo</p>
+                                        </div>
+                                    </div>
+                                    <span class="text-xs font-mono font-bold text-brand-accent bg-blue-950/60 px-2 py-1 rounded border border-blue-800">INNOV3D LAB</span>
+                                </div>
+                            </div>
+
+                            <!-- Highlights under image -->
+                            <div class="mt-3 grid grid-cols-2 gap-2 text-center p-2 bg-slate-50 rounded-xl text-xs font-semibold text-slate-600">
+                                <div class="flex items-center justify-center gap-1.5 py-1">
+                                    <i data-lucide="heart-pulse" class="w-4 h-4 text-brand-blue"></i>
+                                    <span>Prótesis Humanas</span>
+                                </div>
+                                <div class="flex items-center justify-center gap-1.5 py-1 border-l border-slate-200">
+                                    <i data-lucide="graduation-cap" class="w-4 h-4 text-brand-purple"></i>
+                                    <span>Talleres Practicos</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2: ¿QUÉ HACEMOS? -->
+    <section id="que-hacemos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold tracking-widest text-brand-blue uppercase bg-blue-50 px-3 py-1 rounded-full border border-blue-100">Nuestros Pilares</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Dos formas de usar la impresión 3D para <span class="gradient-text">generar impacto</span>
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Desarrollamos tecnología funcional que resuelve problemas concretos en el área médica y transforma el aprendizaje de estudiantes.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                
+                <!-- TARJETA 1 — SALUD 🩺 -->
+                <div class="bg-gradient-to-b from-white to-blue-50/40 rounded-3xl p-8 lg:p-10 border border-slate-200/80 shadow-md card-hover flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/5 rounded-full blur-2xl"></div>
+                    
+                    <div>
+                        <!-- Header Card -->
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-blue-600 text-white flex items-center justify-center shadow-lg shadow-blue-500/30">
+                                <i data-lucide="activity" class="w-7 h-7"></i>
+                            </div>
+                            <span class="text-xs font-bold text-blue-700 bg-blue-100/80 px-3 py-1 rounded-full uppercase">Área Salud 🩺</span>
+                        </div>
+
+                        <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">Prótesis Personalizadas</h3>
+                        <p class="text-slate-600 text-base leading-relaxed mb-6">
+                            Diseñamos y fabricamos soluciones personalizadas considerando las necesidades de cada persona.
+                        </p>
+
+                        <!-- Beneficios -->
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-start gap-3">
+                                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                                </div>
+                                <span class="text-slate-700 font-medium text-sm">Diseño personalizado a medida</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                                </div>
+                                <span class="text-slate-700 font-medium text-sm">Pruebas físicas y ajustes anatómicos</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                                </div>
+                                <span class="text-slate-700 font-medium text-sm">Seguimiento posterior continuo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Microcopy & CTA -->
+                    <div class="pt-6 border-t border-slate-200/60">
+                        <p class="text-xs text-slate-500 italic mb-4 font-medium">"Cada caso es distinto. Conversemos sobre tu necesidad."</p>
+                        <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20consultar%20por%20una%20pr%C3%B3tesis%20personalizada." 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-2xl text-base font-bold text-white bg-brand-blue hover:bg-brand-darkblue shadow transition-all duration-200 gap-2">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            <span>📲 Consultar por WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TARJETA 2 — EDUCACIÓN 📚 -->
+                <div class="bg-gradient-to-b from-white to-purple-50/40 rounded-3xl p-8 lg:p-10 border border-slate-200/80 shadow-md card-hover flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-purple-500/5 rounded-full blur-2xl"></div>
+                    
+                    <div>
+                        <!-- Header Card -->
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-brand-purple text-white flex items-center justify-center shadow-lg shadow-purple-500/30">
+                                <i data-lucide="book-open" class="w-7 h-7"></i>
+                            </div>
+                            <span class="text-xs font-bold text-purple-700 bg-purple-100/80 px-3 py-1 rounded-full uppercase">Área Educación 📚</span>
+                        </div>
+
+                        <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">Talleres de Impresión 3D</h3>
+                        <p class="text-slate-600 text-base leading-relaxed mb-6">
+                            Experiencias prácticas para estudiantes de enseñanza media donde aprenden diseño 3D, impresión y fabricación de sus propias ideas.
+                        </p>
+
+                        <!-- Beneficios -->
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-start gap-3">
+                                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                                </div>
+                                <span class="text-slate-700 font-medium text-sm">Modelado y Diseño en 3D intuitivo</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                                </div>
+                                <span class="text-slate-700 font-medium text-sm">Manejo directo de impresoras 3D</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                                </div>
+                                <span class="text-slate-700 font-medium text-sm">Proceso completo de fabricación digital</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Precio & CTA -->
+                    <div class="pt-6 border-t border-slate-200/60">
+                        <div class="flex items-baseline justify-between mb-4">
+                            <span class="text-xs text-slate-500 font-semibold uppercase tracking-wider">Inversión Educativa:</span>
+                            <div class="text-right">
+                                <span class="text-2xl font-extrabold text-slate-900">Desde $9.000 CLP</span>
+                                <span class="text-xs text-slate-500 font-medium block">por alumno</span>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20consultar%20por%20un%20taller%20de%20impresi%C3%B3n%203D." 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-2xl text-base font-bold text-white bg-brand-purple hover:bg-purple-800 shadow transition-all duration-200 gap-2">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            <span>📲 Reservar taller</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: CÓMO FUNCIONA -->
+    <section class="py-20 bg-slate-100/70 border-y border-slate-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-bold tracking-widest text-brand-purple uppercase bg-purple-100/80 px-3 py-1 rounded-full border border-purple-200">Proceso Sencillo</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    ¿Cómo trabajamos tu caso?
+                </h2>
+                <p class="text-slate-600 text-base">Un camino claro y sin complicaciones para dar respuesta a tu requerimiento.</p>
+            </div>
+
+            <!-- 3 Pasos Visuales -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+                
+                <!-- Paso 1 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm relative z-10 flex flex-col justify-between">
+                    <div>
+                        <div class="text-4xl font-black text-brand-blue/20 mb-4 font-mono">01</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                            <span>Cuéntanos tu necesidad</span>
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Escríbenos por WhatsApp y explícanos qué necesitas o qué problema deseas resolver.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-brand-blue">
+                        <i data-lucide="message-square" class="w-4 h-4 mr-2"></i> Primer contacto sin costo
+                    </div>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm relative z-10 flex flex-col justify-between">
+                    <div>
+                        <div class="text-4xl font-black text-brand-purple/20 mb-4 font-mono">02</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                            <span>Diseñamos la solución</span>
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Evaluamos el caso en detalle y desarrollamos una propuesta personalizada ajustada a los requerimientos.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-brand-purple">
+                        <i data-lucide="cpu" class="w-4 h-4 mr-2"></i> Modelado 3D a medida
+                    </div>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm relative z-10 flex flex-col justify-between">
+                    <div>
+                        <div class="text-4xl font-black text-emerald-500/20 mb-4 font-mono">03</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                            <span>Fabricamos y ajustamos</span>
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Fabricamos la pieza con precisión y realizamos las revisiones necesarias para garantizar un ajuste óptimo.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-emerald-600">
+                        <i data-lucide="shield-check" class="w-4 h-4 mr-2"></i> Entrega e inspección final
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CTA Sección -->
+            <div class="mt-12 text-center">
+                <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20consultar%20mi%20caso%20particular." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-base font-bold text-white bg-slate-900 hover:bg-slate-800 shadow-lg hover:shadow-xl transition-all gap-2">
+                    <span>Quiero consultar mi caso → WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: HISTORIA / MISIÓN -->
+    <section id="nosotros" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Visual Box -->
+                <div class="lg:col-span-5 order-2 lg:order-1">
+                    <div class="bg-gradient-to-br from-slate-900 to-slate-800 rounded-3xl p-8 text-white shadow-xl relative overflow-hidden">
+                        <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-brand-blue/30 rounded-full blur-3xl"></div>
+                        
+                        <div class="space-y-6 relative z-10">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-semibold text-blue-400">
+                                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                                Región de Coquimbo, Chile
+                            </div>
+
+                            <h3 class="text-2xl font-bold">Nuestra Identidad Regional</h3>
+                            
+                            <p class="text-slate-300 text-sm leading-relaxed">
+                                Desde el norte chico chileno nos proyectamos con altos estándares técnicos, manteniendo siempre el trato cálido y la vocación de servicio social.
+                            </p>
+
+                            <div class="space-y-4 pt-4 border-t border-slate-800">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-blue-900/60 border border-blue-700/50 flex items-center justify-center text-blue-400 font-bold">🇨🇱</div>
+                                    <div>
+                                        <p class="text-sm font-bold text-white">Origen Regional</p>
+                                        <p class="text-xs text-slate-400">Nacidos en Coquimbo para descentralizar la innovación</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-purple-900/60 border border-purple-700/50 flex items-center justify-center text-purple-400 font-bold">📦</div>
+                                    <div>
+                                        <p class="text-sm font-bold text-white">Envíos a todo Chile</p>
+                                        <p class="text-xs text-slate-400">Logística preparada para entregar en cualquier región</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-emerald-900/60 border border-emerald-700/50 flex items-center justify-center text-emerald-400 font-bold">💡</div>
+                                    <div>
+                                        <p class="text-sm font-bold text-white">Tecnología con propósito</p>
+                                        <p class="text-xs text-slate-400">Aplicada directamente a necesidades reales</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Story -->
+                <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+                    <span class="text-xs font-bold tracking-widest text-brand-blue uppercase bg-blue-50 px-3 py-1 rounded-full border border-blue-100">Nuestra Filosofía</span>
+                    
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                        De Coquimbo para <span class="gradient-text">todo Chile.</span>
+                    </h2>
+
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                        <strong class="text-slate-900">INNOV3D</strong> nace en la Región de Coquimbo con una idea sencilla: <em class="text-brand-blue font-semibold not-italic">la tecnología no debería ser un privilegio.</em>
+                    </p>
+
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        La impresión 3D puede convertirse en una herramienta fundamental para crear, aprender y desarrollar soluciones adaptadas a las necesidades reales de las personas. 
+                    </p>
+
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Por eso comenzamos aquí, pero pensamos en grande: queremos llevar estas soluciones técnicas y conocimientos prácticos a cada rincón de Chile, acortando brechas y brindando acceso real a la fabricación digital.
+                    </p>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 border-l-4 border-brand-purple text-slate-700 text-sm font-medium">
+                        "Tecnología accesible puesta verdaderamente al servicio de la salud de las personas y la formación educativa."
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 5: PROCESO TÉCNICO DE IMPRESIÓN 3D -->
+    <section class="py-16 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">De una idea a una pieza real.</h2>
+                <p class="text-slate-400 text-sm">Precisión, dedicación y control de calidad en cada etapa del desarrollo.</p>
+            </div>
+
+            <!-- Steps Line -->
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-4 text-center">
+                <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700 flex flex-col items-center">
+                    <div class="w-8 h-8 rounded-full bg-blue-600/30 text-blue-400 flex items-center justify-center font-bold text-xs mb-2">1</div>
+                    <span class="font-bold text-sm text-white">Idea</span>
+                    <span class="text-[10px] text-slate-400 mt-1">Requerimiento</span>
+                </div>
+
+                <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700 flex flex-col items-center">
+                    <div class="w-8 h-8 rounded-full bg-purple-600/30 text-purple-400 flex items-center justify-center font-bold text-xs mb-2">2</div>
+                    <span class="font-bold text-sm text-white">Diseño 3D</span>
+                    <span class="text-[10px] text-slate-400 mt-1">Modelado CAD</span>
+                </div>
+
+                <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700 flex flex-col items-center">
+                    <div class="w-8 h-8 rounded-full bg-indigo-600/30 text-indigo-400 flex items-center justify-center font-bold text-xs mb-2">3</div>
+                    <span class="font-bold text-sm text-white">Preparación</span>
+                    <span class="text-[10px] text-slate-400 mt-1">Laminado & Parámetros</span>
+                </div>
+
+                <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700 flex flex-col items-center">
+                    <div class="w-8 h-8 rounded-full bg-cyan-600/30 text-cyan-400 flex items-center justify-center font-bold text-xs mb-2">4</div>
+                    <span class="font-bold text-sm text-white">Impresión</span>
+                    <span class="text-[10px] text-slate-400 mt-1">Fabricación Capa a Capa</span>
+                </div>
+
+                <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700 flex flex-col items-center">
+                    <div class="w-8 h-8 rounded-full bg-emerald-600/30 text-emerald-400 flex items-center justify-center font-bold text-xs mb-2">5</div>
+                    <span class="font-bold text-sm text-white">Revisión</span>
+                    <span class="text-[10px] text-slate-400 mt-1">Control & Ajuste</span>
+                </div>
+
+                <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700 flex flex-col items-center col-span-2 md:col-span-1">
+                    <div class="w-8 h-8 rounded-full bg-amber-600/30 text-amber-400 flex items-center justify-center font-bold text-xs mb-2">6</div>
+                    <span class="font-bold text-sm text-white">Resultado</span>
+                    <span class="text-[10px] text-slate-400 mt-1">Entrega Final</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 6: DEDICADA A SALUD / PRÓTESIS -->
+    <section id="salud" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-brand-blue text-xs font-bold uppercase">
+                        <i data-lucide="heart" class="w-3.5 h-3.5"></i> Soluciones en Salud
+                    </div>
+
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                        Una solución diseñada <span class="gradient-text">para ti.</span>
+                    </h2>
+
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        No todas las personas necesitan exactamente lo mismo. Por eso desarrollamos soluciones personalizadas en lugar de trabajar con una única pieza estándar para todos.
+                    </p>
+
+                    <!-- 3 Beneficios Principales -->
+                    <div class="space-y-6 pt-2">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-brand-blue flex items-center justify-center flex-shrink-0 font-bold border border-blue-100">
+                                01
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900 mb-1">PERSONALIZACIÓN</h3>
+                                <p class="text-slate-600 text-sm">Diseñada considerando estrictamente las características anatómicas y necesidades específicas del usuario.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-purple-50 text-brand-purple flex items-center justify-center flex-shrink-0 font-bold border border-purple-100">
+                                02
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900 mb-1">AJUSTES Y PRUEBAS</h3>
+                                <p class="text-slate-600 text-sm">Contemplamos instancias de prueba y revisiones técnicas durante el proceso de adaptación.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0 font-bold border border-emerald-100">
+                                03
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900 mb-1">ACOMPAÑAMIENTO</h3>
+                                <p class="text-slate-600 text-sm">Nuestro trabajo no termina al entregar la pieza. Brindamos seguimiento para asegurar el correcto confort.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nota de Confianza -->
+                    <div class="bg-blue-50/60 rounded-2xl p-4 border border-blue-100 text-xs text-slate-600 flex items-start gap-3">
+                        <i data-lucide="info" class="w-5 h-5 text-brand-blue flex-shrink-0 mt-0.5"></i>
+                        <span><strong>Nota de transparencia:</strong> Cada caso se evalúa individualmente. El tiempo y precio final dependen del tipo de solución técnica requerida.</span>
+                    </div>
+
+                    <div>
+                        <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20cuentarte%20mi%20caso%20sobre%20una%20pr%C3%B3tesis." 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center px-8 py-4 rounded-2xl text-base font-bold text-white bg-brand-whatsapp hover:bg-brand-whatsappDark shadow-lg transition-all gap-2">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            <span>📲 Cuéntanos tu caso por WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Graphic Visual -->
+                <div class="lg:col-span-6">
+                    <div class="bg-slate-100 rounded-3xl p-6 border border-slate-200">
+                        <div class="bg-white rounded-2xl p-6 shadow-sm space-y-4">
+                            <div class="flex items-center justify-between border-b pb-4">
+                                <span class="font-bold text-slate-800 text-sm">Atención de Salud 3D</span>
+                                <span class="text-xs bg-emerald-100 text-emerald-700 font-semibold px-2.5 py-1 rounded-full">Evaluación Individual</span>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+                                    <p class="text-xs font-semibold text-slate-700">1. Levantamiento de Medidas</p>
+                                    <p class="text-[11px] text-slate-500">Toma de parámetros antropométricos y necesidades del paciente.</p>
+                                </div>
+                                <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+                                    <p class="text-xs font-semibold text-slate-700">2. Prototipado y Material Biocompatible</p>
+                                    <p class="text-[11px] text-slate-500">Uso de polímeros ligeros, resistentes y de alta durabilidad.</p>
+                                </div>
+                                <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+                                    <p class="text-xs font-semibold text-slate-700">3. Retroalimentación activa</p>
+                                    <p class="text-[11px] text-slate-500">Calibración según el nivel de actividad y comodidad del usuario.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 7: DEDICADA A EDUCACIÓN / TALLERES -->
+    <section id="educacion" class="py-20 bg-gradient-to-b from-purple-50/50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-12 space-y-4">
+                <span class="text-xs font-bold tracking-widest text-brand-purple uppercase bg-purple-100 px-3 py-1 rounded-full border border-purple-200">Educación Práctica</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Aprender haciendo <span class="gradient-text">cambia la forma de aprender.</span>
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Nuestros talleres acercan la fabricación digital a estudiantes de enseñanza media mediante una experiencia altamente práctica y participativa.
+                </p>
+            </div>
+
+            <!-- Steps for Workshop -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+                <div class="bg-white p-6 rounded-2xl border border-purple-100 shadow-sm text-center">
+                    <div class="w-10 h-10 rounded-xl bg-purple-100 text-brand-purple mx-auto flex items-center justify-center font-bold mb-3">1</div>
+                    <h3 class="font-bold text-slate-900 text-base">Diseña</h3>
+                    <p class="text-xs text-slate-500 mt-1">Sintetiza ideas en modelos tridimensionales</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-purple-100 shadow-sm text-center">
+                    <div class="w-10 h-10 rounded-xl bg-purple-100 text-brand-purple mx-auto flex items-center justify-center font-bold mb-3">2</div>
+                    <h3 class="font-bold text-slate-900 text-base">Imprime</h3>
+                    <p class="text-xs text-slate-500 mt-1">Configura parámetros e inicia la máquina</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-purple-100 shadow-sm text-center">
+                    <div class="w-10 h-10 rounded-xl bg-purple-100 text-brand-purple mx-auto flex items-center justify-center font-bold mb-3">3</div>
+                    <h3 class="font-bold text-slate-900 text-base">Aprende</h3>
+                    <p class="text-xs text-slate-500 mt-1">Comprende la resolución de problemas</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-purple-100 shadow-sm text-center">
+                    <div class="w-10 h-10 rounded-xl bg-purple-100 text-brand-purple mx-auto flex items-center justify-center font-bold mb-3">4</div>
+                    <h3 class="font-bold text-slate-900 text-base">Crea</h3>
+                    <p class="text-xs text-slate-500 mt-1">Se lleva su propia pieza física terminada</p>
+                </div>
+            </div>
+
+            <!-- Box Pricing Highlight -->
+            <div class="max-w-xl mx-auto bg-white rounded-3xl p-8 border border-purple-200 shadow-xl text-center space-y-6">
+                <div>
+                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Arancel por Estudiante</span>
+                    <div class="text-4xl font-extrabold text-slate-900 mt-1">Desde $9.000 CLP</div>
+                    <p class="text-xs text-slate-500 mt-1">Incluye materiales de impresión, uso de equipos y certificado participativo.</p>
+                </div>
+
+                <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20reservar%20un%20taller%20de%20impresi%C3%B3n%203D." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full inline-flex items-center justify-center px-8 py-4 rounded-2xl text-base font-bold text-white bg-brand-purple hover:bg-purple-800 shadow-md transition-all gap-2">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    <span>📲 Quiero reservar un taller para mi colegio</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 8: GALERÍA VISUAL MODERNA -->
+    <section class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-widest text-slate-500 uppercase bg-slate-100 px-3 py-1 rounded-full">Evidencia Real</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Así se ve INNOV3D en acción.</h2>
+                <p class="text-slate-600 text-sm">Tecnología, precisión y trabajo directo con estudiantes y usuarios.</p>
+            </div>
+
+            <!-- Clean Gallery Layout -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="group rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 relative aspect-video flex items-center justify-center p-6 text-white text-center">
+                    <div class="space-y-2 z-10">
+                        <i data-lucide="printer" class="w-8 h-8 text-blue-400 mx-auto"></i>
+                        <p class="font-bold text-sm">Impresoras 3D en Operación</p>
+                        <p class="text-[11px] text-slate-400">Calibración fina para alta resolución superficial</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 relative aspect-video flex items-center justify-center p-6 text-white text-center">
+                    <div class="space-y-2 z-10">
+                        <i data-lucide="heart-handshake" class="w-8 h-8 text-purple-400 mx-auto"></i>
+                        <p class="font-bold text-sm">Piezas de Apoyo y Prótesis</p>
+                        <p class="text-[11px] text-slate-400">Diseños ajustados biomecánicamente</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 relative aspect-video flex items-center justify-center p-6 text-white text-center">
+                    <div class="space-y-2 z-10">
+                        <i data-lucide="users" class="w-8 h-8 text-emerald-400 mx-auto"></i>
+                        <p class="font-bold text-sm">Talleres Educativos</p>
+                        <p class="text-[11px] text-slate-400">Estudiantes aprendiendo modelado 3D interactivo</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="group rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 relative aspect-video flex items-center justify-center p-6 text-white text-center">
+                    <div class="space-y-2 z-10">
+                        <i data-lucide="box" class="w-8 h-8 text-amber-400 mx-auto"></i>
+                        <p class="font-bold text-sm">Acabado y Post-Procesado</p>
+                        <p class="text-[11px] text-slate-400">Revisiones manuales antes de cada entrega</p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="group rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 relative aspect-video flex items-center justify-center p-6 text-white text-center">
+                    <div class="space-y-2 z-10">
+                        <i data-lucide="layers" class="w-8 h-8 text-cyan-400 mx-auto"></i>
+                        <p class="font-bold text-sm">Diseño CAD Especializado</p>
+                        <p class="text-[11px] text-slate-400">Modelado digital adaptado a cada requerimiento</p>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="group rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 relative aspect-video flex items-center justify-center p-6 text-white text-center">
+                    <div class="space-y-2 z-10">
+                        <i data-lucide="map" class="w-8 h-8 text-rose-400 mx-auto"></i>
+                        <p class="font-bold text-sm">Envíos a Todo Chile</p>
+                        <p class="text-[11px] text-slate-400">Empaques protegidos para entregas regionales</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 9: PREGUNTAS FRECUENTES (FAQ) -->
+    <section id="faq" class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 space-y-3">
+                <span class="text-xs font-bold tracking-widest text-brand-blue uppercase bg-blue-100 px-3 py-1 rounded-full">Respuestas Claras</span>
+                <h2 class="text-3xl font-extrabold text-slate-900">Preguntas Frecuentes</h2>
+                <p class="text-slate-600 text-sm">Resolvemos tus dudas más comunes de manera transparente.</p>
+            </div>
+
+            <div class="space-y-4" id="faq-accordion">
+                
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="faq-button w-full px-6 py-5 text-left font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50 transition-colors">
+                        <span>¿Cuánto tarda en estar lista una prótesis?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-3">
+                        El tiempo depende del tipo de pieza y del proceso de ajuste requerido. Como referencia inicial, algunos trabajos pueden tomar entre 3 y 7 días hábiles.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="faq-button w-full px-6 py-5 text-left font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50 transition-colors">
+                        <span>¿Son resistentes las piezas impresas en 3D?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-3">
+                        Sí. Utilizamos materiales termoplásticos técnicos adecuados para cada tipo de proyecto y realizamos pruebas de revisión dimensional y resistencia antes de la entrega final.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="faq-button w-full px-6 py-5 text-left font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50 transition-colors">
+                        <span>¿Hacen envíos a regiones fuera de Coquimbo?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-3">
+                        Sí. Aunque nacemos en la Región de Coquimbo, trabajamos con envíos seguros a distintas regiones de todo Chile.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="faq-button w-full px-6 py-5 text-left font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50 transition-colors">
+                        <span>¿Los precios son fijos?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-3">
+                        No en el caso de las prótesis. Cada solución es distinta, por lo que primero necesitamos conocer el caso para entregar una cotización exacta. En el caso de los talleres educativos, contamos con valores base desde $9.000 CLP por alumno.
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="faq-button w-full px-6 py-5 text-left font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50 transition-colors">
+                        <span>¿Los ajustes posteriores están incluidos?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-3">
+                        Contemplamos revisiones y ajustes de encaje según las condiciones específicas acordadas para cada proyecto.
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="faq-button w-full px-6 py-5 text-left font-bold text-slate-900 flex justify-between items-center hover:bg-slate-50 transition-colors">
+                        <span>¿Dónde realizan los talleres educativos?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-3">
+                        Los talleres pueden coordinarse según las necesidades de la institución educativa, ya sea en sus propias dependencias o en espacios habilitados.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 10: CTA FINAL IMPACTANTE -->
+    <section class="py-20 gradient-bg text-white relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-8">
+            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                ¿Tienes una idea, una necesidad o un proyecto?
+            </h2>
+            <p class="text-lg sm:text-xl text-blue-100 max-w-2xl mx-auto font-normal">
+                Cuéntanos qué necesitas. Evaluaremos tu caso y te orientaremos sobre la mejor forma de avanzar.
+            </p>
+            <div class="pt-4">
+                <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20sus%20servicios%20de%20impresi%C3%B3n%203D." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center px-10 py-5 rounded-full text-lg font-extrabold text-slate-900 bg-emerald-400 hover:bg-emerald-300 shadow-2xl hover:scale-105 transition-all duration-200 gap-3">
+                    <i data-lucide="message-circle" class="w-6 h-6 fill-current"></i>
+                    <span>📲 HABLAR CON INNOV3D POR WHATSAPP</span>
+                </a>
+                <p class="text-xs text-blue-200 mt-3 font-medium">Consulta 100% gratuita y sin compromiso.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO DIRECTO -->
+    <section id="contacto" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="phone-call" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold uppercase">WhatsApp Directo</p>
+                        <p class="text-sm font-bold text-slate-900">+56 9 7746 9558</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 text-brand-blue flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="mail" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold uppercase">Correo Electrónico</p>
+                        <p class="text-sm font-bold text-slate-900">contacto@innov3d.cl</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div class="w-12 h-12 rounded-xl bg-purple-100 text-brand-purple flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="instagram" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold uppercase">Redes Sociales</p>
+                        <p class="text-sm font-bold text-slate-900">@innov3d</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="map-pin" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold uppercase">Ubicación & Cobertura</p>
+                        <p class="text-sm font-bold text-slate-900">Coquimbo 🇨🇱 Chile</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-12 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 border-b border-slate-800 pb-8">
+                
+                <div class="flex items-center space-x-3">
+                    <svg viewBox="0 0 160 160" class="w-9 h-9 drop-shadow-md" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Left Pillar 'i' Dot Cube -->
+                        <path d="M 22 46 L 36 38 L 50 46 L 36 54 Z" fill="#C084FC"/>
+                        <path d="M 22 46 L 36 54 L 36 68 L 22 60 Z" fill="#7C3AED"/>
+                        <path d="M 36 54 L 50 46 L 50 60 L 36 68 Z" fill="#A855F7"/>
+                        
+                        <!-- Left Pillar 'i' Stem -->
+                        <path d="M 22 76 L 36 68 L 50 76 L 36 84 Z" fill="#C084FC"/>
+                        <path d="M 22 76 L 36 84 L 36 122 L 22 114 Z" fill="#7C3AED"/>
+                        <path d="M 36 84 L 50 76 L 50 114 L 36 122 Z" fill="#A855F7"/>
+
+                        <!-- Center '3' & Outer 'D' Isometric Block -->
+                        <path d="M 58 46 L 94 25 L 112 35 L 76 56 Z" fill="#C084FC"/>
+                        <path d="M 58 46 L 76 56 L 76 96 L 58 86 Z" fill="#7C3AED"/>
+                        <path d="M 76 56 L 112 35 L 112 52 L 76 73 Z" fill="#7C3AED"/>
+                        <path d="M 76 73 L 112 52 L 130 62 L 94 83 Z" fill="#38BDF8"/>
+                        <path d="M 76 73 L 94 83 L 94 120 L 76 110 Z" fill="#7C3AED"/>
+                        <path d="M 94 83 L 130 62 L 130 78 L 94 99 Z" fill="#3B82F6"/>
+                        <path d="M 58 86 L 94 65 L 112 75 L 76 96 Z" fill="#C084FC"/>
+                        <path d="M 58 86 L 76 96 L 76 132 L 58 122 Z" fill="#7C3AED"/>
+                        <path d="M 76 96 L 130 65 L 148 75 L 94 106 Z" fill="#38BDF8"/>
+
+                        <!-- Outer Frame 'D' loop -->
+                        <path d="M 94 25 L 130 46 L 148 36 L 112 15 Z" fill="#38BDF8"/>
+                        <path d="M 130 46 L 148 36 L 148 108 L 130 118 Z" fill="#2563EB"/>
+                        <path d="M 130 118 L 148 108 L 112 129 L 94 139 Z" fill="#1D4ED8"/>
+                        <path d="M 94 139 L 112 129 L 112 92 L 94 102 Z" fill="#1E3A8A"/>
+                    </svg>
+                    <span class="font-extrabold text-xl text-white tracking-tight">innov<span class="gradient-text">3d</span></span>
+                </div>
+
+                <p class="text-center md:text-left text-xs text-slate-400 max-w-md">
+                    Impresión 3D para Educación y Salud.<br>
+                    Nacida en la Región de Coquimbo. Pensada para todo Chile. 🇨🇱
+                </p>
+
+                <!-- Social Links -->
+                <div class="flex space-x-4">
+                    <a href="https://instagram.com/innov3d" target="_blank" rel="noopener" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-slate-700 flex items-center justify-center text-white transition-colors" aria-label="Instagram">
+                        <i data-lucide="instagram" class="w-4 h-4"></i>
+                    </a>
+                    <a href="https://facebook.com/innov3d" target="_blank" rel="noopener" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-slate-700 flex items-center justify-center text-white transition-colors" aria-label="Facebook">
+                        <i data-lucide="facebook" class="w-4 h-4"></i>
+                    </a>
+                    <a href="https://wa.me/56977469558" target="_blank" rel="noopener" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-slate-700 flex items-center justify-center text-white transition-colors" aria-label="WhatsApp">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="pt-8 text-center text-xs text-slate-500">
+                © 2026 INNOV3D — Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE PERMANENTE DE WHATSAPP -->
+    <div class="fixed bottom-6 right-6 z-50 flex items-center gap-3">
+        <!-- Optional Tooltip -->
+        <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20sus%20servicios%20de%20impresi%C3%B3n%203D." 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="hidden sm:flex items-center gap-2 bg-white text-slate-900 font-bold text-xs px-4 py-2.5 rounded-full shadow-xl border border-slate-200 hover:bg-slate-50 transition-all">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            ¿Hablamos?
+        </a>
+
+        <!-- Main FAB Button -->
+        <a href="https://wa.me/56977469558?text=Hola%20INNOV3D,%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20sus%20servicios%20de%20impresi%C3%B3n%203D." 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Contactar por WhatsApp"
+           class="w-14 h-14 rounded-full bg-brand-whatsapp hover:bg-brand-whatsappDark text-white flex items-center justify-center shadow-2xl hover:scale-110 transition-all duration-300 relative group">
+            <i data-lucide="message-circle" class="w-7 h-7 fill-current"></i>
+            <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full border-2 border-white flex items-center justify-center text-[9px] font-bold text-white">1</span>
+        </a>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle logic
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const closeIcon = document.getElementById('close-icon');
+
+        mobileMenuButton.addEventListener('click', () => {
+            const isExpanded = mobileMenu.classList.contains('hidden');
+            if (isExpanded) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.add('hidden');
+                closeIcon.classList.remove('hidden');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            }
+        });
+
+        // Close Mobile Menu on link click
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            });
+        });
+
+        // Accordion functionality for FAQ
+        const faqButtons = document.querySelectorAll('.faq-button');
+
+        faqButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('.faq-icon');
+                
+                // Toggle current accordion item
+                const isHidden = content.classList.contains('hidden');
+                
+                // Close all other accordions
+                document.querySelectorAll('.faq-content').forEach(item => item.classList.add('hidden'));
+                document.querySelectorAll('.faq-icon').forEach(i => i.style.transform = 'rotate(0deg)');
+
+                if (isHidden) {
+                    content.classList.remove('hidden');
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
